@@ -9,6 +9,7 @@
 3. 원격 마스터 브랜치(remote master branch)와 local master branch의 HEAD를 맞춰줌 (git pull)
 
 4. local에 branch 생성 후 작업 시작 (git checkout -b dev/feature/mainPage)
+
 <br/><br/>
 
 ## 작업 내용 원격 저장소에 반영
